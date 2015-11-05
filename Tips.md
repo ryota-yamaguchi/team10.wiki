@@ -14,6 +14,10 @@ db/migrateに作成されるクラスに以下のように記述
     end
 
 以下を実行
-rake redmine:plugins:migrate
-ruby bin/rails destroy redmine_plugin_model team10 droptable
+
+    rake redmine:plugins:migrate
+    ruby bin/rails destroy redmine_plugin_model team10 droptable
+
+これで処理しないとmigrateのVersionテーブルが狂う
+最後は・・「 rake db:migrate:reset 」でリセット可能
 
