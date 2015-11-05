@@ -1,5 +1,5 @@
 
-    ruby bin/rails generate redmine_plugin_model team10 roomstatus name:string sort_key:integer closed_flg:boolean delete_flg:boolean
+    ruby bin/rails generate redmine_plugin_model team10 roomstatus name:string sort:integer closed:boolean deleted:boolean
 
 |No|Columne|Type|Description|Update|
 |----|----|----|----|----|
