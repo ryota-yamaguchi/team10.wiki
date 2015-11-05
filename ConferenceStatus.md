@@ -1,6 +1,6 @@
 ## conferencestatus
 
-    ruby bin/rails generate model redmine_plugin_model team10 conferencestatus name:string
+    ruby bin/rails generate redmine_plugin_model team10 conferencestatus name:string
 
 |No|Columne|Type|Description|Update|
 |----|----|----|----|----|
