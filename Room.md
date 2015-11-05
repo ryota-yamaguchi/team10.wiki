@@ -12,3 +12,8 @@
 |7|create_on|datetime|作成日時|2015/11/05|
 |8|update_on|datetime|更新日時|2015/11/05|
 |9|closed_on|datetime|完了日時|2015/11/05|
+
+
+Room用Controller
+
+    ruby bin/rails generate redmine_plugin_controller team10 room index new edit show create update destroy
