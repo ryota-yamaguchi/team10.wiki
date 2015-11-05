@@ -1,9 +1,9 @@
 
-    ruby bin/rails generate redmine_plugin_model team10 room room_id:integer name:string description:string author_id:integer owner_id:integer room_status_id:integer create_on:datetime update_on:datetime closed_on:datetime
+    ruby bin/rails generate redmine_plugin_model team10 room name:string description:string author_id:integer owner_id:integer room_status_id:integer create_on:datetime update_on:datetime closed_on:datetime
 
 |No|Columne|Type|Description|Update|
 |----|----|----|----|----|
-|1|room_id|integer|会議室ID|2015/11/05|
+|1|id|integer|自動生成|2015/11/05|
 |2|name|string|会議室名|2015/11/05|
 |3|description|string|内容|2015/11/05|
 |4|author_id|integer|作成者|2015/11/05|
