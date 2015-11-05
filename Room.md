@@ -1,4 +1,3 @@
-## room
 
     ruby bin/rails generate redmine_plugin_model team10 room room_id:integer name:string description:string author_id:integer owner_id:integer room_status_id:integer create_on:datetime update_on:datetime closed_on:datetime
 
