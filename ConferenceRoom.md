@@ -1,6 +1,6 @@
 ## conferenceroom
 
-    ruby bin/rails generate model redmine_plugin_model team10 conferenceroom name:string description:string author_id:integer owner_id:integer status_id:integer create_on:datetime update_on:datetime closed_on:datetime
+    ruby bin/rails generate redmine_plugin_model team10 conferenceroom name:string description:string author_id:integer owner_id:integer status_id:integer create_on:datetime update_on:datetime closed_on:datetime conferencestatus name:string
 
 |No|Columne|Type|Description|Update|
 |----|----|----|----|----|
