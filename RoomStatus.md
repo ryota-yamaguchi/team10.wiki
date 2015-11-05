@@ -1,4 +1,3 @@
-## roomstatus
 
     ruby bin/rails generate redmine_plugin_model team10 roomstatus room_status_id:integer name:string
 
