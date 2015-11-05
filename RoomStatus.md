@@ -9,11 +9,11 @@
 |4|closed|boolean|完了フラグ（このフラグがtrueの場合、その会議室は利用できない）|2015/11/05|
 |5|deleted|boolean|削除フラグ（このフラグがtrueの場合、その会議室は表示されない)|2015/11/05|
 
-初期データ
+### 初期データ
 
-ruby bin/rails console で下記を実行
-（rake での投入方法を別途調査）
+生成したmigrate用のファイルに以下を追加（ ex:) 002_create_room_statuses.rb )
 
+    #初期データ投入
     RoomStatus.create( :name => 'OPEN', :sort => 1, :closed => FALSE, :deleted => FALSE )
     RoomStatus.create( :name => 'CLOSED', :sort => 99, :closed => TRUE, :deleted => FALSE )
     RoomStatus.create( :name => 'DELETED', :sort => 999, :closed => FALSE, :deleted => TRUE )
