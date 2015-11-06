@@ -25,3 +25,13 @@ db/migrateに作成されるクラスに以下のように記述
 
 再起動する。（再読み込みが必要な為、Webrickの場合、Internal Serverエラーとなる ）
 
+## 初期データの投入方法
+作成したマイグレーションファイルに以下のような形で追記
+
+    #初期データ投入
+    RoomStatus.create( :name => 'OPEN', :sort => 1, :closed => FALSE, :deleted => FALSE )
+    RoomStatus.create( :name => 'CLOSED', :sort => 99, :closed => TRUE, :deleted => FALSE )
+    RoomStatus.create( :name => 'DELETED', :sort => 999, :closed => FALSE, :deleted => TRUE )
+
+
+
