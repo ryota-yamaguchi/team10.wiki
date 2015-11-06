@@ -14,6 +14,10 @@
 |9|update_on|datetime|更新日時|2015/11/05|
 |10|closed_on|datetime|完了日時|2015/11/05|
 
+データ作成
+
+    Room.create( :name => 'TEST', :description => 'For Test', :author_id => 1, :owner_id => 1, :open => true, :use => true, :create_on => Time.now, :update_on => Time.now )
+
 Room用Controller
 
     ruby bin/rails generate redmine_plugin_controller team10 room index new edit show create update destroy
