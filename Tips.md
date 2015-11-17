@@ -35,7 +35,7 @@ db/migrateに作成されるクラスに以下のように記述
 
 上記方法は開発中の暫定的なものなので注意！
 
-## カラムの追加
+## migrateでのカラムの追加 ( Update 2015/11/17 )
 
 db/migrateに　XXX_add_columnname_to_tablename.erbを作成する
 
